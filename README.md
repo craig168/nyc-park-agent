@@ -1,1 +1,5 @@
-# nyc-park-agent
+playwright
+pandas
+openpyxl
+requests
+google-genai
